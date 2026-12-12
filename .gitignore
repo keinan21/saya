@@ -1,0 +1,4 @@
+results/
+*.zip
+*.safetensors
+__pycache__/
